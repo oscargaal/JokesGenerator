@@ -1,0 +1,25 @@
+{
+  "name": "jokesproject",
+  "version": "1.0.0",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "dev:server": "nodemon index.js",
+    "dev:css": "tailwindcss -i ./src/input.css -o ./public/output.css --watch",
+    "dev": "concurrently \"npm run dev:server\" \"npm run dev:css\""
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "@tailwindcss/cli": "^4.1.14",
+    "axios": "^1.12.2",
+    "ejs": "^3.1.10",
+    "express": "^5.1.0",
+    "nodemon": "^3.1.10"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  }
+}

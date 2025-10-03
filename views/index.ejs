@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Jokes Generator</title>
+    <link href="/output.css" rel="stylesheet">
+</head>
+
+<body class="bg-gray-100 text-center p-10">
+
+    <!-- Jokes Generator Section -->
+    <div class="bg-white p-10 w-[50%] rounded-lg text-center mb-10 mx-auto">
+        <h1 class="text-3xl font-bold text-blue-600 mb-5">Jokes Generator</h1>
+
+        <div class="mb-5">
+            <p class="text-lg">
+                <%= setup %>
+            </p>
+            <p class="text-lg font-semibold">
+                <%= delivery %>
+            </p>
+            <p class="text-lg">
+                <%= joke %>
+            </p>
+        </div>
+
+        <div class="flex justify-center items-center gap-4">
+            <p class="bg-blue-600 px-3 py-1 rounded-full border-2 border-black font-bold text-white">
+                <%= category %>
+            </p>
+        </div>
+    </div>
+
+    <!-- Single Form Section: Category + Blacklist Flags -->
+    <div class="bg-white p-10 w-[50%] rounded-lg text-center mx-auto">
+        <form action="/submit" method="post" class="flex flex-col gap-10">
+
+            <!-- Category Section -->
+            <div>
+                <h2 class="text-3xl font-bold text-blue-600 mb-5">Category</h2>
+                <div class="flex flex-wrap justify-center gap-6">
+                    <div class="flex flex-col gap-1 font-semibold">
+                        <label for="programming">Programming</label>
+                        <input type="radio" name="category" id="programming" value="programming">
+                    </div>
+
+                    <div class="flex flex-col gap-1 font-semibold">
+                        <label for="misc">Misc</label>
+                        <input type="radio" name="category" id="misc" value="misc">
+                    </div>
+
+                    <div class="flex flex-col gap-1 font-semibold">
+                        <label for="dark">Dark</label>
+                        <input type="radio" name="category" id="dark" value="dark">
+                    </div>
+
+                    <div class="flex flex-col gap-1 font-semibold">
+                        <label for="pun">Pun</label>
+                        <input type="radio" name="category" id="pun" value="pun">
+                    </div>
+
+                    <div class="flex flex-col gap-1 font-semibold">
+                        <label for="spooky">Spooky</label>
+                        <input type="radio" name="category" id="spooky" value="spooky">
+                    </div>
+
+                    <div class="flex flex-col gap-1 font-semibold">
+                        <label for="christmas">Christmas</label>
+                        <input type="radio" name="category" id="christmas" value="christmas">
+                    </div>
+                </div>
+            </div>
+
+            <!-- Blacklist Flags Section -->
+            <div>
+                <h2 class="text-3xl font-bold text-blue-600 mb-5">Blacklist Flags</h2>
+                <div class="flex flex-wrap justify-center gap-6">
+                    <div class="flex flex-col gap-1 font-semibold">
+                        <label for="nsfw">NSFW</label>
+                        <input type="checkbox" name="nsfw" id="nsfw">
+                    </div>
+
+                    <div class="flex flex-col gap-1 font-semibold">
+                        <label for="religious">Religious</label>
+                        <input type="checkbox" name="religious" id="religious">
+                    </div>
+
+                    <div class="flex flex-col gap-1 font-semibold">
+                        <label for="political">Political</label>
+                        <input type="checkbox" name="political" id="political">
+                    </div>
+
+                    <div class="flex flex-col gap-1 font-semibold">
+                        <label for="racist">Racist</label>
+                        <input type="checkbox" name="racist" id="racist">
+                    </div>
+
+                    <div class="flex flex-col gap-1 font-semibold">
+                        <label for="sexist">Sexist</label>
+                        <input type="checkbox" name="sexist" id="sexist">
+                    </div>
+
+                    <div class="flex flex-col gap-1 font-semibold">
+                        <label for="explicit">Explicit</label>
+                        <input type="checkbox" name="explicit" id="explicit">
+                    </div>
+                </div>
+            </div>
+
+            <!-- Submit Button -->
+            <input class="mt-5 bg-blue-600 px-3 py-1 rounded-full border-2 border-black font-bold text-white w-[50%] mx-auto" type="submit" value="Submit">
+        </form>
+    </div>
+
+</body>
+
+</html>
